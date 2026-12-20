@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting
+    url: https://droidbridge.net/troubleshooting/
+    about: Your Mac does not go online through the phone? Start here.
+  - name: Licenses, purchases and refunds
+    url: https://droidbridge.net/contact/
+    about: Contact us privately. Please do not post license keys or order numbers in public issues.
