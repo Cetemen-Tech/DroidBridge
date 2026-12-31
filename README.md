@@ -46,7 +46,7 @@
 
 ## Pricing
 
-- **Free for 10 days.** The trial starts only when you choose it.
+- **Free for 3 days.** The trial starts only when you choose it.
 - **One-time purchase of $9.99.** No subscription, and all DroidBridge 1.x updates are included. One license works on
   up to 3 Macs, with a 14-day refund.
 
